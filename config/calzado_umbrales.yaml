@@ -1,0 +1,43 @@
+BU: CALZADO
+niveles: ["SAFE","LEAN","MEDIO","ALTO VOLUMEN","TEMP"]
+umbrales_base:
+  wos_min: 6.0
+  wos_ok_low: 6.0
+  wos_ok_high: 16.0
+  wos_very_high: 24.0
+  stock_final_min: 40.0
+  cedis_min_days: 7.0
+  cedis_very_high_days: 45.0
+  repos_ratio_ok_min: 0.70
+  repos_ratio_ok_max: 1.20
+target_wos_por_nivel:
+  SAFE: 7.0
+  LEAN: 9.0
+  MEDIO: 11.0
+  ALTO VOLUMEN: 13.0
+  TEMP: 15.0
+acciones_validas:
+  - ENVIAR
+  - ENVIAR SAFE
+  - ENVIAR LEAN
+  - ENVIAR MEDIO
+  - ENVIAR ALTO VOLUMEN
+  - ENVIAR TEMP
+  - ENVIAR Y AJUSTAR BUFFER
+  - ENVIAR, EMPUJAR Y AJUSTAR BUFFER
+  - ESPERAR
+  - AJUSTAR BUFFER
+  - ENVIAR Y EMPUJAR
+  - DISTRIBUIR MINIMA
+columnas_alias:
+  sku: ["Item","SKU","Modelo","Código","Articulo","Artículo"]
+  division: ["Division Code","Division","División"]
+  tipo_surtido: ["Tipo Surtido","Surtido","Nivel","Nivel Surtido"]
+  inventario_tiendas: ["Inventario Tiendas","Inv Tiendas","On Hand","On Hand Tienda","OH (Tienda)"]
+  transito: ["Transito","Tránsito","In Transit","Transit"]
+  stock_final: ["Stock Final","Inv Final","Final Stock","SF"]
+  wos: ["WOS","Weeks of Supply","Semanas de Inventario","Semanas de Abasto"]
+  buffer: ["BUFFER","Buffer"]
+  cobertura_cedis_dias: ["Cobertura CEDIS","Cobertura DC (días)","Cobertura DC"]
+  ventas_periodo: ["Pzas Venta","PzasVenta","Ventas","Ventas 4W","Ventas 8W","Ventas 12W","PZ Venta","Pzas_venta","Venta"]
+  distribucion_plan: ["Distribucion Plan","Distribución Plan","Distribucion","Distribución"]
